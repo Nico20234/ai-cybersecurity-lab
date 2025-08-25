@@ -1,0 +1,10 @@
+host,port,state
+hostA,22,open
+hostA,80,open
+hostA,443,open
+hostB,3306,open
+hostB,22,closed
+hostB,80,closed
+hostC,22,closed
+hostC,8080,open
+
